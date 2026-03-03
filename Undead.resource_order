@@ -1,0 +1,22 @@
+{
+  "FolderOrderSettings":[
+    {"name":"objects","order":2,"path":"folders/objects.yy",},
+    {"name":"sprite","order":1,"path":"folders/sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Oceiling","order":5,"path":"objects/Oceiling/Oceiling.yy",},
+    {"name":"Oplatform","order":2,"path":"objects/Oplatform/Oplatform.yy",},
+    {"name":"Oplayer","order":1,"path":"objects/Oplayer/Oplayer.yy",},
+    {"name":"Oreward","order":4,"path":"objects/Oreward/Oreward.yy",},
+    {"name":"oSolid","order":6,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oSpikes","order":3,"path":"objects/oSpikes/oSpikes.yy",},
+    {"name":"Room1_1","order":3,"path":"rooms/Room1_1/Room1_1.yy",},
+    {"name":"Room1_2","order":4,"path":"rooms/Room1_2/Room1_2.yy",},
+    {"name":"Sceiling","order":5,"path":"sprites/Sceiling/Sceiling.yy",},
+    {"name":"Splatform","order":1,"path":"sprites/Splatform/Splatform.yy",},
+    {"name":"Splayer","order":2,"path":"sprites/Splayer/Splayer.yy",},
+    {"name":"Sprite6","order":6,"path":"sprites/Sprite6/Sprite6.yy",},
+    {"name":"Sreward","order":4,"path":"sprites/Sreward/Sreward.yy",},
+    {"name":"Sspikes","order":3,"path":"sprites/Sspikes/Sspikes.yy",},
+  ],
+}
